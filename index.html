@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>چالش زیست کنکور</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--a:#10b981;--b:#064e3b;--ink:#eafff6;--mute:#93b8a9;--card:rgba(255,255,255,.07);--line:rgba(255,255,255,.15);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body[data-g="10"]{--a:#10b981;--b:#064e3b}
+body[data-g="11"]{--a:#22d3ee;--b:#0c4a6e}
+body[data-g="12"]{--a:#f5b94a;--b:#4c1d95}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:radial-gradient(120% 80% at 80% 0%,color-mix(in srgb,var(--a) 26%,transparent),transparent 60%),radial-gradient(100% 70% at 0% 100%,var(--b),transparent 70%),#07131a;background-attachment:fixed;color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.8}
+#bg{position:fixed;inset:0;overflow:hidden;z-index:0;pointer-events:none}
+.cell{position:absolute;bottom:0;border-radius:50%;border:1.5px solid color-mix(in srgb,var(--a) 45%,transparent);background:radial-gradient(circle at 30% 30%,color-mix(in srgb,var(--a) 28%,transparent),transparent 70%);animation:fl linear infinite;opacity:.55}
+@keyframes fl{from{transform:translateY(20vh)}to{transform:translateY(-120vh)}}
+#dna{position:absolute;inset-inline-end:-30px;top:0;height:100%;width:120px;opacity:.16;color:var(--a);animation:sw 9s ease-in-out infinite alternate}
+@keyframes sw{to{transform:translateX(14px)}}
+.w{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:14px 16px 56px}
+header{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.pill,.ic{min-height:40px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:0 12px;font:inherit;cursor:pointer;backdrop-filter:blur(10px)}
+.ic{width:40px;padding:0;display:grid;place-items:center}
+.sp{flex:1}
+.pill.on{background:var(--a);border-color:var(--a);color:#05241b;font-weight:700}
+h1{font-size:28px;font-weight:800;margin:8px 0 4px;line-height:1.4}
+h2{font-size:17px;margin:0 0 8px}
+.sub{color:var(--mute);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);backdrop-filter:blur(14px);border-radius:20px;padding:18px;margin-top:14px}
+.btn{width:100%;min-height:50px;margin-top:14px;border:0;border-radius:14px;background:var(--a);color:#05241b;font:inherit;font-weight:800;font-size:16px;cursor:pointer;transition:transform .12s,box-shadow .2s}
+.btn:hover{box-shadow:0 0 22px color-mix(in srgb,var(--a) 55%,transparent)}.btn:active{transform:scale(.98)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+input{width:100%;min-height:50px;margin-top:10px;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--ink);font:inherit;font-size:16px}
+input:focus,button:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.gs{display:grid;gap:12px;margin-top:14px}
+.g{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:start;padding:18px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer;backdrop-filter:blur(12px);transition:border-color .2s,box-shadow .2s,transform .12s}
+.g:hover{box-shadow:0 0 24px color-mix(in srgb,var(--gc) 50%,transparent);border-color:var(--gc)}.g:active{transform:scale(.985)}
+.g b{font-size:20px;display:block}.g i{width:14px;height:44px;border-radius:8px;background:var(--gc)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.bar{height:8px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden;margin:12px 0 16px}
+.bar i{display:block;height:100%;background:var(--a);transition:width .3s}
+.q{font-size:18px;line-height:2;margin:0}
+.opt{display:block;width:100%;text-align:start;min-height:52px;margin-top:10px;padding:10px 14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);font:inherit;cursor:pointer;transition:border-color .15s,box-shadow .2s}
+.opt:hover:not(:disabled){border-color:var(--a);box-shadow:0 0 16px color-mix(in srgb,var(--a) 35%,transparent)}
+.opt:disabled{cursor:default}
+.opt.ok{background:#12b76a;border-color:#86efac;color:#022c16;box-shadow:0 0 22px #34d399aa}
+.opt.bad{background:#7f1d1d;border-color:#f87171;color:#fff}
+.shake{animation:sh .4s}@keyframes sh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.fb{margin-top:14px;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.08);font-size:14px}
+.ring{width:58px;height:58px;position:relative;flex:none}.ring svg{transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:5}.ring .tr{stroke:rgba(255,255,255,.14)}.ring .pr{stroke:var(--a);stroke-linecap:round;stroke-dasharray:151;transition:stroke .3s}
+.ring.warn .pr{stroke:#f87171}.ring span{position:absolute;inset:0;display:grid;place-items:center;font-weight:800}
+.big{font-size:56px;font-weight:800;color:var(--a);line-height:1.2;text-align:center}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px;text-align:center}
+.st div{background:rgba(255,255,255,.07);border-radius:14px;padding:10px 4px}.st b{display:block;font-size:20px}
+.kv{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)}.kv:last-child{border:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.lb{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.lb:last-child{border:0}
+.m{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;font-weight:800;color:#2a1b00;background:rgba(255,255,255,.12)}
+.m1{background:radial-gradient(circle at 30% 30%,#fff3b0,#e0a800);box-shadow:0 0 14px #e0a80088}.m2{background:radial-gradient(circle at 30% 30%,#fff,#9aa5b1)}.m3{background:radial-gradient(circle at 30% 30%,#ffd3a8,#b8672d)}
+.lb small{color:var(--mute)}.lb .n{text-align:end;font-weight:800;color:var(--a)}
+@media(prefers-reduced-motion:reduce){.cell,#dna,.shake{animation:none}}
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<div class="w"><header id="hd"></header><main id="app"></main></div>
+<script>
+// اتصال به Supabase برای جدول مسابقه‌ی مشترک
+const CFG = { url: 'https://azhbimlkkcwuvoftrcga.supabase.co', key: 'sb_publishable_THYWrwP2kjJk3K9b3vFz5A_sQm6YM9J' };
+
+const TOTAL = 60, NAMES = { 10: 'دهم', 11: 'یازدهم', 12: 'دوازدهم' }, GC = { 10: '#10b981', 11: '#22d3ee', 12: '#f5b94a' };
+const Q = {
+10: [
+['اندامک اصلی تولید ATP در یاخته کدام است؟',['هسته','ریبوزوم','میتوکندری','لیزوزوم'],2,'بیشتر ATP در تنفس یاخته‌ای و درون میتوکندری ساخته می‌شود.'],
+['ساختار اصلی غشای یاخته را کدام مولکول می‌سازد؟',['فسفولیپید','نشاسته','DNA','سلولز'],0,'فسفولیپیدها دو لایه‌ای را می‌سازند که پروتئین‌ها در آن قرار دارند.'],
+['آنزیم آمیلاز بزاق روی کدام ماده اثر می‌کند؟',['پروتئین','نشاسته','چربی','نوکلئیک اسید'],1,'آمیلاز گوارش نشاسته را از دهان آغاز می‌کند.'],
+['بیشترین جذب مواد مغذی در کدام بخش لوله گوارش انجام می‌شود؟',['معده','مری','روده باریک','روده بزرگ'],2,'پرزها و ریزپرزها سطح جذب روده باریک را زیاد می‌کنند.'],
+['کدام رگ خون کم‌اکسیژن را از قلب به شش‌ها می‌برد؟',['سرخرگ ششی','سیاهرگ ششی','سرخرگ آئورت','سیاهرگ زبرین'],0,'سرخرگ ششی از بطن راست خارج می‌شود.'],
+['تبادل گازهای تنفسی در شش‌ها در کدام ساختار رخ می‌دهد؟',['نای','نایژک','حبابک','پرده جنب'],2,'دیواره نازک حبابک‌ها و مویرگ‌های اطراف آن تبادل گاز را ممکن می‌کند.'],
+['گلیکولیز در کدام بخش یاخته انجام می‌شود؟',['میتوکندری','ماده زمینه‌ای سیتوپلاسم','هسته','شبکه آندوپلاسمی'],1,'گلیکولیز بدون نیاز به اکسیژن در سیتوپلاسم رخ می‌دهد.'],
+['آب و مواد معدنی در گیاه از ریشه به برگ‌ها از کدام آوند بالا می‌رود؟',['آبکش','چوبی','هر دو','هیچ‌کدام'],1,'انتقال آب و مواد معدنی خام برعهده آوند چوبی است.']
+],
+11: [
+['واحد ساختاری و عملی دستگاه عصبی کدام است؟',['نفرون','نورون','آکسون','سیناپس'],1,'یاخته عصبی (نورون) پیام عصبی را تولید و منتقل می‌کند.'],
+['کدام هورمون قند خون را کاهش می‌دهد؟',['گلوکاگون','انسولین','آدرنالین','کورتیزول'],1,'انسولین ورود گلوکز به یاخته‌ها و ذخیره آن را افزایش می‌دهد.'],
+['در پتانسیل عمل، ورود کدام یون باعث مثبت شدن داخل یاخته می‌شود؟',['سدیم','پتاسیم','کلر','کلسیم'],0,'باز شدن کانال‌های سدیمی دریچه‌دار ورود سدیم را افزایش می‌دهد.'],
+['کدام بخش مغز مسئول تعادل بدن و هماهنگی حرکات است؟',['مخ','مخچه','بصل‌النخاع','هیپوتالاموس'],1,'مخچه حرکات ارادی را هماهنگ و تعادل را حفظ می‌کند.'],
+['لنفوسیت B پس از شناسایی آنتی‌ژن به کدام یاخته تمایز می‌یابد که آنتی‌بادی می‌سازد؟',['یاخته خاطره','پلاسموسیت','ماستوسیت','نوتروفیل'],1,'پلاسموسیت‌ها آنتی‌بادی ترشح می‌کنند.'],
+['واحد ساختاری و عملی کلیه کدام است؟',['نفرون','نورون','آلوئول','پرز'],0,'نفرون‌ها خون را صاف می‌کنند و ادرار می‌سازند.'],
+['میوز چه یاخته‌هایی با تعداد کروموزوم نصف می‌سازد؟',['پیکری','گامت','بنیادی','عصبی'],1,'میوز با کاهش تعداد کروموزوم‌ها گامت می‌سازد.'],
+['کدام هورمون در پاسخ به استرس طولانی از قشر فوق کلیه ترشح می‌شود؟',['انسولین','کورتیزول','اکسی‌توسین','تیروکسین'],1,'کورتیزول از قشر فوق کلیه ترشح می‌شود.']
+],
+12: [
+['رنابسپاراز در رونویسی چه چیزی می‌سازد؟',['پروتئین','RNA','لیپید','DNA'],1,'رنابسپاراز بر اساس الگوی DNA مولکول RNA می‌سازد.'],
+['بر اساس قاعده چارگف در DNA دورشته‌ای، مقدار آدنین با کدام باز برابر است؟',['گوانین','سیتوزین','تیمین','اوراسیل'],2,'آدنین با تیمین و گوانین با سیتوزین جفت می‌شود.'],
+['ترجمه در کدام ساختار یاخته انجام می‌شود؟',['ریبوزوم','هسته','دستگاه گلژی','واکوئول'],0,'ریبوزوم‌ها mRNA را می‌خوانند و پلی‌پپتید می‌سازند.'],
+['کدون آغاز ترجمه که متیونین را رمز می‌کند کدام است؟',['UAA','AUG','UGA','GGC'],1,'AUG کدون آغاز است و UAA و UGA کدون پایان‌اند.'],
+['کدام جهش معمولاً باعث تغییر چارچوب خواندن می‌شود؟',['جانشینی هم‌معنی','حذف یک نوکلئوتید','جانشینی بی‌معنی','هیچ‌کدام'],1,'حذف یا اضافه یک نوکلئوتید سه‌تایی‌ها را جابه‌جا می‌کند.'],
+['از تلاقی Aa × Aa با غالبیت کامل، نسبت فنوتیپی فرزندان چیست؟',['۱:۱','۳:۱','۱:۲:۱','۹:۳:۳:۱'],1,'سه‌چهارم فرزندان فنوتیپ غالب و یک‌چهارم نهفته دارند.'],
+['تکامل در سطح جمعیت یعنی چه؟',['تغییر فراوانی آلل‌ها','تغییر یک فرد','افزایش اندازه','مهاجرت'],0,'تکامل یعنی تغییر فراوانی آلل‌ها در جمعیت در طول نسل‌ها.'],
+['کدام آنزیم در مهندسی ژنتیک DNA را در جایگاه‌های اختصاصی می‌برد؟',['لیگاز','آنزیم برشی','هلیکاز','DNA پلیمراز'],1,'آنزیم‌های برشی DNA را در توالی‌های مشخص قطع می‌کنند.']
+]};
+
+const $ = s => document.querySelector(s), app = $('#app'), hd = $('#hd');
+const fa = n => String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]).replace('.', '٫');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+
+/* ---------- صدا (Web Audio) ---------- */
+let ac, muted = L.get('zk_mute', false);
+function tone(f, d = .12, type = 'sine', v = .06, at = 0) {
+  if (muted) return;
+  try {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+    const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + at;
+    o.type = type; o.frequency.value = f; g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.0001, t + d);
+    o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + d);
+  } catch {}
+}
+const sfx = {
+  click: () => tone(520, .06, 'triangle'),
+  ok: () => { tone(660, .15); tone(880, .28, 'sine', .06, .12); },
+  bad: () => { tone(200, .22, 'sawtooth', .035); tone(150, .25, 'sawtooth', .035, .14); },
+  tick: () => tone(900, .04, 'square', .02),
+  win: () => [523, 659, 784, 1046].forEach((f, i) => tone(f, .3, 'sine', .06, i * .14))
+};
+
+/* ---------- ذخیره‌سازی رکوردها (مشترک با Supabase) ---------- */
+const store = {
+  failed: false,
+  async add(r) {
+    const all = L.get('zk_scores', []); all.push(r); L.set('zk_scores', all.slice(-300));
+    try {
+      const res = await fetch(CFG.url + '/rest/v1/scores', { method: 'POST', headers: { apikey: CFG.key, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+        body: JSON.stringify({ name: r.name, grade: r.grade, pct: r.pct, speed: r.speed, correct: r.t, wrong: r.w, unanswered: r.u, avg_time: r.avg }) });
+      if (!res.ok) throw 0;
+    } catch { store.failed = true; }
+  },
+  async list() {
+    try {
+      const res = await fetch(CFG.url + '/rest/v1/scores?select=*&order=created_at.desc&limit=300', { headers: { apikey: CFG.key } });
+      if (!res.ok) throw 0;
+      store.failed = false;
+      return (await res.json()).map(r => ({ name: r.name, grade: r.grade, pct: +r.pct, speed: r.speed, t: r.correct, w: r.wrong, u: r.unanswered, ts: r.created_at }));
+    } catch { store.failed = true; return L.get('zk_scores', []); }
+  }
+};
+
+/* ---------- پس‌زمینه ---------- */
+(function () {
+  const bg = $('#bg');
+  for (let i = 0; i < 14; i++) {
+    const d = document.createElement('div'), s = 20 + Math.random() * 70;
+    d.className = 'cell'; d.style.cssText = `width:${s}px;height:${s}px;left:${Math.random() * 100}%;animation-duration:${14 + Math.random() * 18}s;animation-delay:${-Math.random() * 20}s`;
+    bg.appendChild(d);
+  }
+  let a = '', b = '', r = '';
+  for (let y = 0; y <= 100; y += 3) { const x = 50 + 34 * Math.sin(y / 7); const x2 = 100 - x; a += (y ? 'L' : 'M') + x + ' ' + y * 8; b += (y ? 'L' : 'M') + x2 + ' ' + y * 8; if (y % 6 === 0) r += `<line x1="${x}" y1="${y * 8}" x2="${x2}" y2="${y * 8}"/>`; }
+  bg.insertAdjacentHTML('beforeend', `<svg id="dna" viewBox="0 0 100 800" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="2"><path d="${a}"/><path d="${b}"/>${r}</svg>`);
+})();
+
+/* ---------- وضعیت و صفحه‌ها ---------- */
+let st = { name: L.get('zk_name', ''), s: '' }, locked = false, tm, t0, lastSec, auto;
+const ICON_ON = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
+const ICON_OFF = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l5 6M22 9l-5 6"/></svg>';
+
+function header() {
+  hd.innerHTML = st.name ? `<button class="pill" id="who">${esc(st.name)}</button><span class="sp"></span>
+    <button class="pill ${st.s === 'grades' ? 'on' : ''}" data-go="grades">بازی</button>
+    <button class="pill ${st.s === 'board' ? 'on' : ''}" data-go="board">مسابقه</button>
+    <button class="ic" id="mt" aria-label="قطع و وصل صدا">${muted ? ICON_OFF : ICON_ON}</button>` :
+    `<span class="sp"></span><button class="ic" id="mt" aria-label="قطع و وصل صدا">${muted ? ICON_OFF : ICON_ON}</button>`;
+  $('#mt').onclick = () => { muted = !muted; L.set('zk_mute', muted); if (!muted) sfx.click(); header(); };
+  if ($('#who')) $('#who').onclick = () => { sfx.click(); go('name'); };
+  hd.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { sfx.click(); go(b.dataset.go); });
+}
+function go(s) {
+  clearInterval(tm); clearTimeout(auto); st.s = s; header();
+  if (s !== 'quiz' && s !== 'result') delete document.body.dataset.g;
+  ({ name: viewName, grades: viewGrades, board: viewBoard })[s]();
+}
+
+function viewName() {
+  app.innerHTML = `<h1>چالش زیست کنکور</h1><p class="sub">با نام یا نام مستعار وارد شو و با دیگران رقابت کن.</p>
+    <div class="card"><h2>نام بازیکن</h2><input id="nm" maxlength="20" placeholder="مثلاً نازنین" value="${esc(st.name)}"><button class="btn" id="ok">ورود به بازی</button></div>`;
+  const submit = () => { const v = $('#nm').value.trim(); if (v.length < 2) { $('#nm').focus(); return; } sfx.click(); st.name = v; L.set('zk_name', v); go('grades'); };
+  $('#ok').onclick = submit; $('#nm').onkeydown = e => { if (e.key === 'Enter') submit(); };
+}
+
+function viewGrades() {
+  app.innerHTML = `<h1>پایه‌ات رو انتخاب کن</h1><p class="sub">${fa(Q[10].length)} سوال چهارگزینه‌ای، ${fa(TOTAL)} ثانیه برای هر سوال.</p>
+    <div class="gs">${[10, 11, 12].map(g => `<button class="g" style="--gc:${GC[g]}" data-g="${g}"><span><b>زیست ${NAMES[g]}</b><span class="sub">شروع آزمون</span></span><i></i></button>`).join('')}</div>`;
+  app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { sfx.click(); startQuiz(+b.dataset.g); });
+}
+
+function startQuiz(g) { st.g = g; st.i = 0; st.rec = []; st.s = 'quiz'; document.body.dataset.g = g; header(); showQ(); }
+
+function showQ() {
+  const q = Q[st.g][st.i], N = Q[st.g].length;
+  locked = false; t0 = performance.now(); lastSec = TOTAL;
+  app.innerHTML = `<div class="card" id="qc"><div class="top"><div><div class="sub">زیست ${NAMES[st.g]}</div><b>سوال ${fa(st.i + 1)} از ${fa(N)}</b></div>
+    <div class="ring" id="rg"><svg width="58" height="58" viewBox="0 0 58 58"><circle class="tr" cx="29" cy="29" r="24"/><circle class="pr" id="pr" cx="29" cy="29" r="24"/></svg><span id="tt">${fa(TOTAL)}</span></div></div>
+    <div class="bar"><i style="width:${st.i / N * 100}%"></i></div>
+    <p class="q">${q[0]}</p>${q[1].map((o, k) => `<button class="opt" data-k="${k}">${o}</button>`).join('')}<div id="fb"></div></div>`;
+  app.querySelectorAll('.opt').forEach(b => b.onclick = () => pick(+b.dataset.k));
+  clearInterval(tm); tm = setInterval(tick, 100); tick();
+}
+function tick() {
+  const left = Math.max(0, TOTAL - (performance.now() - t0) / 1000), s = Math.ceil(left);
+  $('#pr').style.strokeDashoffset = 151 * (1 - left / TOTAL); $('#tt').textContent = fa(s);
+  if (left <= 10) { $('#rg').classList.add('warn'); if (s !== lastSec && s > 0) sfx.tick(); }
+  lastSec = s; if (left <= 0) pick(-1);
+}
+function pick(k) {
+  if (locked) return; locked = true; clearInterval(tm);
+  const q = Q[st.g][st.i], spent = Math.min(TOTAL, (performance.now() - t0) / 1000), left = TOTAL - spent, ok = k === q[2];
+  st.rec.push({ ok, u: k < 0, left, spent });
+  app.querySelectorAll('.opt').forEach((b, i) => { b.disabled = true; if (i === q[2]) b.classList.add('ok'); else if (i === k) b.classList.add('bad'); });
+  if (k >= 0) { if (ok) sfx.ok(); else { sfx.bad(); $('#qc').classList.add('shake'); } } else sfx.bad();
+  const last = st.i === Q[st.g].length - 1;
+  $('#fb').innerHTML = `<div class="fb"><b>${k < 0 ? 'زمان تمام شد (نزده)' : ok ? 'درست' : 'غلط'}</b> · ${q[3]}</div><button class="btn" id="nx">${last ? 'مشاهده کارنامه' : 'سوال بعدی'}</button>`;
+  $('#nx').onclick = next; if (k < 0) auto = setTimeout(next, 3500);
+}
+function next() { clearTimeout(auto); sfx.click(); st.i++; st.i >= Q[st.g].length ? finish() : showQ(); }
+
+function finish() {
+  const N = Q[st.g].length, T = st.rec.filter(r => r.ok).length, W = st.rec.filter(r => !r.ok && !r.u).length, U = N - T - W;
+  const pct = Math.round(Math.max(0, (3 * T - W) / (3 * N) * 100) * 10) / 10;
+  const base = Math.round(pct * 10), bonus = st.rec.filter(r => r.ok).reduce((a, r) => a + Math.round(100 * r.left / TOTAL), 0), speed = base + bonus;
+  const ans = st.rec.filter(r => !r.u), avg = ans.length ? Math.round(ans.reduce((a, r) => a + r.spent, 0) / ans.length * 10) / 10 : 0;
+  st.saving = store.add({ name: st.name, grade: st.g, pct, speed, t: T, w: W, u: U, avg, ts: new Date().toISOString() });
+  st.s = 'result'; header(); sfx.win();
+  app.innerHTML = `<div class="card"><div class="sub" style="text-align:center">کارنامه ${esc(st.name)} · زیست ${NAMES[st.g]}</div>
+    <div class="big">${fa(pct)}٪</div><div class="sub" style="text-align:center">درصد کنکور</div>
+    <div class="st"><div><b>${fa(T)}</b>درست</div><div><b>${fa(W)}</b>غلط</div><div><b>${fa(U)}</b>نزده</div></div></div>
+    <div class="card"><div class="kv"><span>امتیاز سرعتی</span><b>${fa(speed)}</b></div><div class="kv"><span>امتیاز پایه (درصد × ۱۰)</span><span>${fa(base)}</span></div>
+    <div class="kv"><span>پاداش سرعت پاسخ درست</span><span>${fa(bonus)}</span></div><div class="kv"><span>میانگین زمان پاسخ‌گویی</span><span>${fa(avg)} ثانیه</span></div></div>
+    <button class="btn" id="again">بازی دوباره</button><button class="btn ghost" id="lb">دیدن جدول مسابقه</button>`;
+  $('#again').onclick = () => { sfx.click(); go('grades'); }; $('#lb').onclick = () => { sfx.click(); go('board'); };
+}
+
+let flt = 0, srt = 'pct';
+async function viewBoard() {
+  app.innerHTML = `<h1>مسابقه</h1><p class="sub">برترین رکوردهای همه‌ی بازیکن‌ها</p><div class="card" id="bx"><p class="sub">در حال بارگذاری…</p></div>`;
+  if (st.saving) await st.saving;
+  const all = await store.list();
+  const draw = () => {
+    const rows = all.filter(r => !flt || r.grade === flt).sort((a, b) => b[srt] - a[srt] || b.speed - a.speed).slice(0, 20);
+    $('#bx').innerHTML = `${store.failed ? '<div class="fb">اتصال به سرور برقرار نشد؛ فقط رکوردهای همین دستگاه نمایش داده می‌شه.</div>' : ''}<div class="chips">${[[0, 'همه پایه‌ها'], [10, 'دهم'], [11, 'یازدهم'], [12, 'دوازدهم']].map(([v, t]) => `<button class="pill ${flt === v ? 'on' : ''}" data-f="${v}">${t}</button>`).join('')}</div>
+      <div class="chips"><button class="pill ${srt === 'pct' ? 'on' : ''}" data-s="pct">بالاترین درصد</button><button class="pill ${srt === 'speed' ? 'on' : ''}" data-s="speed">بالاترین امتیاز سرعتی</button></div>
+      <div style="margin-top:8px">${rows.length ? rows.map((r, i) => `<div class="lb"><span class="m m${i < 3 ? i + 1 : ''}">${fa(i + 1)}</span>
+        <div><b>${esc(r.name)}</b><br><small>${NAMES[r.grade]} · ${fa(r.t)} درست، ${fa(r.w)} غلط، ${fa(r.u)} نزده · ${new Date(r.ts).toLocaleDateString('fa-IR')}</small></div>
+        <div class="n">${srt === 'pct' ? fa(r.pct) + '٪' : fa(r.speed)}<br><small>${srt === 'pct' ? fa(r.speed) + ' امتیاز' : fa(r.pct) + '٪'}</small></div></div>`).join('') : '<p class="sub">هنوز رکوردی ثبت نشده. اولین نفر باش.</p>'}</div>`;
+    $('#bx').querySelectorAll('[data-f]').forEach(b => b.onclick = () => { sfx.click(); flt = +b.dataset.f; draw(); });
+    $('#bx').querySelectorAll('[data-s]').forEach(b => b.onclick = () => { sfx.click(); srt = b.dataset.s; draw(); });
+  };
+  draw();
+}
+
+go(st.name ? 'grades' : 'name');
+</script>
+</body>
+</html>
